@@ -520,7 +520,7 @@ function randomRecipe(){
             <ul class="nav nav-tabs active pt-3 px-lg-4" id="myTab" role="tablist">
               <li class="nav-item" role="presentation">
                 <button
-                  class="nav-link"
+                  class="nav-link active"
                   id="home-tab"
                   data-bs-toggle="tab"
                   data-bs-target="#home-tab-pane"
